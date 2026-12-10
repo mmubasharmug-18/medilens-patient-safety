@@ -1,0 +1,68 @@
+group_a,group_b,severity,effect,advice,organs
+nsaid,anticoagulant,major,NSAID painkillers raise the chance of serious bleeding when taken with a blood thinner.,Avoid this pair. Ask the doctor for a safer pain medicine.,stomach
+antiplatelet,anticoagulant,major,Two kinds of blood thinners together can cause serious bleeding.,Take together only if the doctor prescribed both.,stomach
+nsaid,nsaid,major,These are two painkillers of the same type. Together they add risk without extra relief.,Use only one. Ask the pharmacist which one to keep.,"kidney,stomach"
+nsaid,antiplatelet,moderate,NSAID painkillers can cause stomach bleeding with aspirin or clopidogrel and can weaken the heart protection of aspirin.,Ask the doctor about timing or a safer painkiller.,stomach
+nsaid,ace_inhibitor,moderate,NSAID painkillers can reduce blood flow to the kidneys and weaken the blood pressure medicine.,Avoid long use. Keep kidney tests up to date.,kidney
+nsaid,arb,moderate,NSAID painkillers can reduce blood flow to the kidneys and weaken the blood pressure medicine.,Avoid long use. Keep kidney tests up to date.,kidney
+nsaid,loop_diuretic,moderate,An NSAID painkiller with a water tablet can strain the kidneys and weaken the water tablet.,Avoid long use. Drink enough water unless told otherwise.,kidney
+nsaid,potassium_sparing,moderate,An NSAID painkiller with this water tablet can raise potassium and strain the kidneys.,Avoid long use. Ask the doctor about potassium tests.,kidney
+nsaid,biguanide,moderate,NSAID painkillers can harm the kidneys and weak kidneys let metformin build up in the body.,Avoid if kidney function is low. Ask the doctor.,kidney
+nsaid,ssri,moderate,NSAID painkillers with this type of antidepressant raise the chance of stomach bleeding.,Ask the doctor about stomach protection.,stomach
+nsaid,corticosteroid,moderate,NSAID painkillers with steroids raise the chance of stomach ulcers and bleeding.,Take with food and ask about stomach protection.,stomach
+nsaid,fluoroquinolone,moderate,This mix can raise the chance of seizures.,Use with care. Tell the doctor if you ever had seizures.,
+nsaid,beta_blocker,minor,NSAID painkillers can slightly weaken blood pressure medicines.,Check blood pressure more often if used for many days.,kidney
+nsaid,calcium_channel_blocker,minor,NSAID painkillers can slightly weaken blood pressure medicines.,Check blood pressure more often if used for many days.,kidney
+anticoagulant,ssri,moderate,This type of antidepressant can add to the bleeding risk.,Watch for bruising or bleeding and tell the doctor.,
+antiplatelet,ssri,moderate,This type of antidepressant can add to the bleeding risk.,Watch for bruising or bleeding and tell the doctor.,
+anticoagulant,corticosteroid,moderate,Steroids can change how strong the blood thinner is and add to stomach bleeding.,Ask the doctor to check INR more often.,stomach
+antiplatelet,antiplatelet,moderate,Two blood thinners of this type raise the chance of bleeding.,Take together only if the doctor prescribed both.,stomach
+ssri,ssri,major,Two antidepressants of this type can cause serotonin syndrome (agitation and fast heartbeat).,Use only one unless the doctor prescribed both.,
+ssri,opioid,major,Raises the chance of serotonin syndrome and seizures.,Avoid unless the doctor says it is needed.,
+benzodiazepine,opioid,major,Can cause very slow breathing and heavy sleepiness.,Avoid this pair. Do not drive.,
+benzodiazepine,gabapentinoid,moderate,Both cause sleepiness and together the effect is stronger.,Take the lowest doses and avoid driving.,
+benzodiazepine,benzodiazepine,moderate,Two sedatives of the same type add up and cause heavy sleepiness.,Use only one unless the doctor prescribed both.,
+opioid,gabapentinoid,moderate,Can cause heavy sleepiness and slow breathing.,Take the lowest doses and avoid driving.,
+gabapentinoid,gabapentinoid,moderate,These are the same type of medicine taken twice.,Use only one.,kidney
+ace_inhibitor,arb,major,Using both can drop blood pressure too much and harm the kidneys.,Use only one unless the doctor prescribed both.,kidney
+ace_inhibitor,ace_inhibitor,major,Two medicines of the same type can drop blood pressure too much and harm the kidneys.,Use only one.,kidney
+arb,arb,major,Two medicines of the same type can drop blood pressure too much and harm the kidneys.,Use only one.,kidney
+potassium_sparing,ace_inhibitor,major,Can raise potassium to a dangerous level.,Needs regular potassium tests. Ask the doctor.,kidney
+potassium_sparing,arb,major,Can raise potassium to a dangerous level.,Needs regular potassium tests. Ask the doctor.,kidney
+loop_diuretic,corticosteroid,moderate,Both can lower potassium in the blood.,Ask about a potassium blood test.,
+beta_blocker,beta_blocker,moderate,Two medicines of the same type can slow the heartbeat too much.,Use only one unless the doctor prescribed both.,
+beta_blocker,sulfonylurea,moderate,Beta blockers can hide the warning signs of low blood sugar.,Check blood sugar more often.,
+beta_blocker,beta_agonist,moderate,Beta blockers can block the effect of an asthma inhaler.,Tell the doctor if you have asthma.,
+beta_blocker,cardiac_glycoside,moderate,Both slow the heart and together the heartbeat can become too slow.,Check your pulse and ask the doctor.,
+sulfonylurea,sulfonylurea,major,Two diabetes tablets of the same type can drop blood sugar dangerously.,Use only one unless the doctor prescribed both.,
+fluoroquinolone,sulfonylurea,moderate,Can cause low or unstable blood sugar.,Check blood sugar more often.,
+fluoroquinolone,corticosteroid,moderate,Raises the chance of tendon injury.,Stop the antibiotic and call the doctor if a tendon hurts.,
+corticosteroid,antidiabetic,moderate,Steroids raise blood sugar so diabetes medicine may work less well.,Check blood sugar more often.,
+statin,statin,major,Two statins together raise the chance of severe muscle damage.,Use only one.,"liver,kidney"
+qt_drug,qt_drug,moderate,Both can affect heart rhythm and together the risk is higher.,Ask the doctor especially if you have heart disease.,
+ppi,ppi,moderate,These are the same type of acid reducer taken twice.,Use only one.,
+antihistamine,antihistamine,moderate,These are the same type of allergy medicine taken twice and cause more drowsiness.,Use only one.,
+prokinetic,prokinetic,moderate,These are the same type of medicine taken twice.,Use only one.,
+thyroid,ppi,minor,Acid reducers can lower how well thyroid tablets are absorbed.,Take the thyroid tablet on an empty stomach and keep thyroid tests up to date.,
+pde5_inhibitor,nitrate,major,Can drop blood pressure to a dangerous level.,Never take together.,
+polyvalent_cation,fluoroquinolone,moderate,"Antacids, iron and calcium bind ciprofloxacin-type antibiotics, so less of the antibiotic reaches the blood.","Take the antibiotic at least two hours before or six hours after the antacid, iron or calcium.",
+polyvalent_cation,tetracycline,moderate,"Antacids, iron and calcium bind doxycycline, so the antibiotic works less well.",Keep them at least two to three hours apart.,
+polyvalent_cation,thyroid,moderate,"Iron, calcium and antacids reduce the absorption of levothyroxine.",Take levothyroxine on an empty stomach and keep these four hours apart.,thyroid
+polyvalent_cation,polyvalent_cation,minor,"Antacid, iron and calcium products together can bind each other and upset the stomach or bowels.",Check whether you need more than one. Keep iron two hours away from antacids and calcium.,
+sedating_antihistamine,benzodiazepine,moderate,Both cause drowsiness. Together they can cause heavy sleepiness and poor balance.,Avoid driving and ask the pharmacist before combining them.,brain
+sedating_antihistamine,opioid,moderate,Both cause drowsiness. Together they can slow breathing.,Avoid this pair or ask the doctor.,brain
+sedating_antihistamine,sedating_antihistamine,moderate,Two sleepy antihistamines add up. Many cough syrups and allergy tablets contain one.,Use only one product of this kind.,
+anticholinergic,anticholinergic,moderate,"Together they add dry mouth, constipation, blurred vision, confusion and trouble passing urine, mainly in older people.",Ask the doctor if you need both.,
+sulfa_antibiotic,sulfonylurea,moderate,Co-trimoxazole can push sugar too low when taken with diabetes tablets of this type.,Check blood sugar more often during the course.,pancreas
+sulfa_antibiotic,ace_inhibitor,moderate,"Co-trimoxazole can raise blood potassium, and so can this blood pressure medicine.",Ask the doctor to check potassium if the course is long.,kidney
+sulfa_antibiotic,arb,moderate,"Co-trimoxazole can raise blood potassium, and so can this blood pressure medicine.",Ask the doctor to check potassium if the course is long.,kidney
+sulfa_antibiotic,potassium_sparing,major,Co-trimoxazole with spironolactone can raise potassium to a dangerous level.,Avoid this pair or have potassium checked.,kidney
+thiazide,nsaid,moderate,Painkillers of the NSAID type reduce the water tablet effect and can harm the kidneys.,Use paracetamol instead if possible.,kidney
+thiazide,corticosteroid,moderate,Both can lower potassium.,Ask the doctor about a potassium check.,
+thiazide,cardiac_glycoside,moderate,Low potassium from the water tablet makes digoxin more likely to cause heart rhythm problems.,Have potassium checked regularly.,heart
+antiarrhythmic,beta_blocker,moderate,Together they can slow the heart too much.,The doctor should monitor pulse and heart rhythm.,heart
+alpha_blocker,pde5_inhibitor,moderate,Both lower blood pressure. Dizziness or fainting is possible.,Start with the lowest strength and stand up slowly.,
+alpha_blocker,calcium_channel_blocker,minor,Both can lower blood pressure. Some people feel dizzy on standing.,Stand up slowly.,
+tca,ssri,moderate,"SSRIs can raise amitriptyline levels, and both affect serotonin and the heart rhythm.",Ask the doctor. A lower dose or a blood level may be needed.,heart
+tca,opioid,moderate,Amitriptyline with tramadol raises the risk of seizures and serotonin syndrome.,Ask the doctor before combining them.,brain
+tca,benzodiazepine,moderate,Both cause drowsiness. Together they can cause heavy sleepiness and falls.,Avoid driving. Ask the doctor.,brain

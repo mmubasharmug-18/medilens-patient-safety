@@ -1,0 +1,111 @@
+import { Activity, Bell, Bot, FlaskConical, LayoutDashboard, LockKeyhole, Network, Pill, Settings, ShoppingBag } from "lucide-react";
+
+export const navItems = [
+  {
+    path: "/",
+    label: "Overview",
+    short: "Home",
+    icon: LayoutDashboard,
+    phase: 1,
+  },
+  {
+    path: "/medicines",
+    label: "My Medicines",
+    short: "Medicines",
+    icon: Pill,
+    phase: 2,
+    when: "26 Nov to 2 Dec",
+    blurb: "Your medicine list with brand and generic names, so duplicates are caught early.",
+    features: [
+      "Brand name and generic name side by side",
+      "Warning when two brands hold the same salt",
+      "Add by typing, pill photo or prescription photo",
+    ],
+  },
+  {
+    path: "/graph",
+    label: "Interaction Graph",
+    short: "Graph",
+    icon: Network,
+    phase: 2,
+    when: "26 Nov to 2 Dec",
+    blurb: "See how your medicines affect each other as a simple map.",
+    features: [
+      "Medicines shown as nodes",
+      "Green, yellow and red lines for severity",
+      "Reason and confidence for every line",
+    ],
+  },
+  {
+    path: "/labs",
+    label: "Lab Reports",
+    short: "Labs",
+    icon: FlaskConical,
+    phase: 3,
+    when: "3 to 9 Dec",
+    blurb: "Upload a lab report and understand it in simple Urdu.",
+    features: [
+      "High and low values shown in charts",
+      "Urdu and Roman Urdu explanation",
+      "Warnings when a lab value clashes with a medicine",
+    ],
+  },
+  {
+    path: "/organs",
+    label: "Organ Stress Meter",
+    short: "Organs",
+    icon: Activity,
+    phase: 3,
+    when: "3 to 9 Dec",
+    blurb: "See how much load your medicines put on the kidneys, liver and stomach.",
+    features: ["Kidney, liver and stomach bars", "Bars move live when medicines change"],
+  },
+  {
+    path: "/check",
+    label: "Check Before You Buy",
+    short: "Check",
+    icon: ShoppingBag,
+    phase: 4,
+    when: "10 to 15 Dec",
+    blurb: "Check a new medicine against your list before you buy it.",
+    features: [
+      "Compare with current medicines",
+      "Checks against allergies, conditions and age",
+      "Clear reason and confidence level",
+    ],
+  },
+  {
+    path: "/reminders",
+    label: "Reminders",
+    short: "Reminders",
+    icon: Bell,
+    phase: 4,
+    blurb: "Reminders for every dose.",
+    features: ["Dose reminders", "Ramadan mode"],
+  },
+  {
+    path: "/assistant",
+    label: "Health Assistant",
+    short: "Assistant",
+    icon: Bot,
+    phase: 5,
+  },
+  {
+    path: "/settings",
+    label: "Settings",
+    short: "Settings",
+    icon: Settings,
+    phase: 6,
+  },
+  {
+    path: "/admin",
+    label: "Admin Panel",
+    short: "Admin",
+    icon: LockKeyhole,
+    phase: 7,
+    adminOnly: true,
+  },
+];
+
+export const visibleNav = (user) =>
+  navItems.filter((entry) => !entry.hidden && (!entry.adminOnly || user?.role === "admin"));

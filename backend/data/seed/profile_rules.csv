@@ -1,0 +1,46 @@
+kind,trigger,target_kind,target,severity,effect,advice,organs,confidence
+allergy,penicillin,salt,cefixime|ceftriaxone|cefuroxime,moderate,Cephalosporin antibiotics are related to penicillin. A small number of penicillin allergic people react to them too.,Tell the doctor about the penicillin allergy before using this antibiotic.,,Medium
+allergy,aspirin|salicylate,group,nsaid,moderate,People who are allergic to aspirin often react to other painkillers of this type.,Ask the doctor or pharmacist before using it.,,Medium
+allergy,nsaid|ibuprofen|diclofenac|naproxen,group,salicylate,moderate,People who are allergic to this type of painkiller can also react to aspirin.,Ask the doctor or pharmacist before using it.,,Medium
+condition,kidney|renal|ckd,group,nsaid,major,NSAID painkillers reduce blood flow to the kidneys and can make kidney disease worse.,Avoid. Paracetamol is usually the safer choice. Ask the doctor.,kidney,High
+condition,kidney|renal|ckd,salt,metformin,moderate,Metformin builds up in the body when the kidneys are weak. The dose may need to be lowered or stopped.,Ask the doctor to check the kidney tests and the dose.,kidney,High
+condition,kidney|renal|ckd,group,ace_inhibitor|arb,moderate,These medicines can raise potassium and change how the kidneys work. Regular blood tests are needed.,Do not stop on your own. Ask the doctor about kidney and potassium tests.,kidney,High
+condition,kidney|renal|ckd,group,potassium_sparing,major,This water tablet can raise potassium to a dangerous level when the kidneys are weak.,Ask the doctor before using it. Potassium needs regular checks.,kidney,High
+condition,kidney|renal|ckd,group,gabapentinoid,moderate,This medicine leaves the body through the kidneys. The usual dose can be too high.,Ask the doctor to adjust the dose.,kidney,High
+condition,liver|hepatic|hepatitis|cirrhosis,salt,paracetamol,moderate,Paracetamol is processed by the liver. High or long use can harm a weak liver.,Keep to the lowest dose and ask the doctor.,liver,High
+condition,liver|hepatic|hepatitis|cirrhosis,group,statin,moderate,Cholesterol tablets can raise liver enzymes. A weak liver needs closer checks.,Ask the doctor about liver tests.,liver,Medium
+condition,liver|hepatic|hepatitis|cirrhosis,salt,valproate|carbamazepine,moderate,This seizure medicine is processed by the liver and can harm it.,Ask the doctor about liver tests and the dose.,liver,Medium
+condition,ulcer|gastritis|stomach bleeding,group,nsaid|salicylate,major,These painkillers irritate the stomach lining and can cause bleeding in someone with an ulcer or gastritis.,Avoid. Ask the doctor for a safer pain medicine.,stomach,High
+condition,ulcer|gastritis|stomach bleeding,group,corticosteroid,moderate,Steroids can make stomach ulcers worse.,Take with food and ask the doctor about stomach protection.,stomach,Medium
+condition,asthma,group,beta_blocker,moderate,Beta blockers can tighten the airways and trigger asthma attacks.,Ask the doctor about another option.,,High
+condition,asthma,group,nsaid|salicylate,moderate,Some people with asthma get worse after aspirin and similar painkillers.,Ask the doctor or pharmacist before using it.,,Medium
+condition,heart failure,group,nsaid,moderate,NSAID painkillers make the body hold water and can make heart failure worse.,Avoid regular use. Ask the doctor.,kidney,High
+condition,hypertension|high blood pressure,group,nsaid,moderate,NSAID painkillers can raise blood pressure and weaken blood pressure medicines.,Avoid regular use. Ask the doctor or pharmacist.,kidney,High
+condition,diabetes,group,corticosteroid,moderate,Steroids raise blood sugar.,Check blood sugar more often and tell the doctor.,,High
+condition,diabetes,group,fluoroquinolone,moderate,This antibiotic can cause sudden high or low blood sugar in people with diabetes.,Check blood sugar more often during the course.,,Medium
+condition,pregnan,group,ace_inhibitor|arb|statin,major,This medicine is not safe in pregnancy and can harm the baby.,Do not take it. Tell the doctor right away.,,High
+condition,pregnan,salt,warfarin|doxycycline,major,This medicine is not safe in pregnancy and can harm the baby.,Do not take it. Tell the doctor right away.,,High
+condition,pregnan,group,nsaid,moderate,NSAID painkillers are not recommended in pregnancy.,Ask the doctor before using it.,,Medium
+age,min:65,group,benzodiazepine,major,Older people are more likely to become drowsy and fall and break a bone with this medicine.,Ask the doctor about lowering the dose or stopping it slowly.,,Medium
+age,min:65,group,nsaid,moderate,Older people have a higher risk of stomach bleeding and kidney problems with these painkillers.,Use the lowest dose for the shortest time. Ask the doctor.,"kidney,stomach",Medium
+age,min:65,group,sulfonylurea,moderate,Older people are more likely to get very low blood sugar with this diabetes medicine.,Ask the doctor to review the dose.,,Medium
+age,min:65,salt,tramadol,moderate,Older people are more likely to get dizziness and confusion with tramadol.,Ask the doctor to review the dose.,,Medium
+age,max:11,salt,aspirin,major,Aspirin in children can cause a rare but serious illness called Reye syndrome.,Do not give it. Ask the doctor for a safer medicine.,liver,High
+age,max:11,salt,tramadol,major,Tramadol is not safe for young children.,Do not give it. Ask the doctor.,,High
+age,max:11,group,fluoroquinolone,moderate,This antibiotic is only used in children when no other choice exists.,Use only if the doctor prescribed it for the child.,,Medium
+age,max:11,salt,doxycycline,moderate,Doxycycline can stain growing teeth in young children.,Use only if the doctor prescribed it for the child.,,Medium
+condition,dengue,group,nsaid|salicylate,major,"In dengue, painkillers like ibuprofen, diclofenac and aspirin raise the risk of bleeding.",Use paracetamol for fever and ask the doctor.,stomach,High
+condition,hypertension|high blood pressure,salt,pseudoephedrine,moderate,This decongestant can raise blood pressure.,Ask the pharmacist for a cold medicine without a decongestant.,heart,Medium
+condition,heart|arrhythmia|palpitation,salt,pseudoephedrine,moderate,This decongestant can speed up the heart.,Ask the doctor or pharmacist before using it.,heart,Medium
+condition,glaucoma,group,anticholinergic,major,Medicines of this type can raise eye pressure.,Ask the eye doctor before using them.,eyes,Medium
+condition,prostate|bph|urine retention,group,anticholinergic,moderate,These medicines can make it harder to pass urine.,Ask the doctor before using them.,kidney,Medium
+condition,heart failure,salt,pioglitazone,major,Pioglitazone makes the body hold water and can worsen heart failure.,Avoid it. Ask the doctor for another diabetes medicine.,heart,High
+condition,asthma,salt,propranolol,major,Propranolol can trigger asthma attacks.,Ask the doctor for another medicine.,lungs,High
+condition,epilepsy|seizure,salt,tramadol,major,Tramadol can bring on seizures.,Ask the doctor for another pain medicine.,brain,High
+allergy,sulfa|sulfonamide|septran|bactrim|cotrimoxazole,salt,co_trimoxazole,major,Co-trimoxazole is a sulfa medicine and can cause a serious allergic reaction.,Do not use it. Tell the doctor about the allergy.,skin,High
+allergy,penicillin,salt,cephradine,moderate,Cephradine is related to penicillin. A few penicillin allergic people react to it.,Tell the doctor about the penicillin allergy first.,,Medium
+allergy,iron,salt,ferrous_sulfate,moderate,You noted an iron allergy.,Ask the doctor before using iron.,,Medium
+age,min:65,group,anticholinergic,moderate,"Older people are more sensitive to confusion, dry mouth and constipation from these medicines.",Ask the doctor if a safer choice exists.,brain,Medium
+age,min:65,group,sedating_antihistamine,moderate,Sleepy antihistamines raise the risk of confusion and falls in older people.,Ask the doctor or pharmacist about a non-sleepy option.,brain,Medium
+age,max:1,salt,promethazine,major,Promethazine can slow breathing in babies.,Do not give it to babies. Ask the doctor.,lungs,High
+age,max:11,salt,ketorolac,major,Ketorolac is not for children unless a doctor prescribes it.,Ask the doctor.,kidney,Medium

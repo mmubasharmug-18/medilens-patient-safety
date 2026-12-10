@@ -1,0 +1,74 @@
+salt_a,salt_b,severity,effect,advice,organs
+warfarin,metronidazole,major,Metronidazole can raise warfarin levels and cause serious bleeding.,Avoid this pair or ask the doctor to check INR very often.,
+warfarin,fluconazole,major,Fluconazole strongly increases the effect of warfarin and the risk of bleeding.,Avoid this pair or ask the doctor to check INR very often.,
+warfarin,clarithromycin,major,Clarithromycin can raise INR and cause bleeding.,Ask the doctor for a different antibiotic or closer INR checks.,
+warfarin,ciprofloxacin,moderate,Ciprofloxacin can increase the effect of warfarin.,Ask the doctor to check INR during the antibiotic course.,
+warfarin,azithromycin,moderate,Azithromycin can increase the effect of warfarin.,Ask the doctor to check INR during the antibiotic course.,
+warfarin,doxycycline,moderate,Doxycycline can increase the effect of warfarin.,Ask the doctor to check INR during the antibiotic course.,
+warfarin,amoxicillin,minor,Amoxicillin may slightly raise the effect of warfarin.,Mention it to the doctor; watch for bruising.,
+warfarin,paracetamol,moderate,Regular high doses of paracetamol can raise INR.,Keep paracetamol to the lowest dose and tell the doctor.,
+warfarin,carbamazepine,moderate,Carbamazepine can weaken warfarin so clots may not be prevented.,Ask the doctor to adjust the warfarin dose and check INR.,
+warfarin,levothyroxine,moderate,Changes in thyroid dose can change how strong warfarin is.,Check INR after any thyroid dose change.,
+warfarin,tramadol,moderate,Tramadol can raise INR and the risk of bleeding.,Ask the doctor to check INR.,
+clopidogrel,omeprazole,moderate,Omeprazole may reduce how well clopidogrel works.,Ask the doctor about pantoprazole instead.,
+clopidogrel,esomeprazole,moderate,Esomeprazole may reduce how well clopidogrel works.,Ask the doctor about pantoprazole instead.,
+clarithromycin,atorvastatin,major,Clarithromycin raises the statin level and can cause severe muscle damage that harms the kidneys.,Pause the statin during the antibiotic only if the doctor says so.,kidney
+clarithromycin,simvastatin,major,Clarithromycin raises the statin level and can cause severe muscle damage that harms the kidneys.,Do not take together. Ask the doctor.,kidney
+clarithromycin,carbamazepine,major,Clarithromycin raises carbamazepine levels and can cause dizziness and double vision.,Do not combine without the doctor.,
+clarithromycin,digoxin,major,Clarithromycin raises digoxin levels and can cause digoxin poisoning.,Do not combine without the doctor and a digoxin level test.,kidney
+clarithromycin,domperidone,major,Both affect heart rhythm and together can cause a dangerous irregular heartbeat.,Do not take together.,
+fluconazole,domperidone,major,Both affect heart rhythm and together can cause a dangerous irregular heartbeat.,Do not take together.,
+clarithromycin,amlodipine,moderate,Clarithromycin can raise amlodipine levels and drop blood pressure too low.,Watch for dizziness and tell the doctor.,
+clarithromycin,sildenafil,moderate,Clarithromycin can raise sildenafil levels.,Use a lower sildenafil dose only if the doctor says so.,
+clarithromycin,alprazolam,moderate,Clarithromycin can raise alprazolam levels and cause heavy sleepiness.,Ask the doctor about the dose.,
+clarithromycin,rivaroxaban,moderate,Clarithromycin can raise rivaroxaban levels and the risk of bleeding.,Ask the doctor before combining.,
+fluconazole,rivaroxaban,moderate,Fluconazole can raise rivaroxaban levels and the risk of bleeding.,Ask the doctor before combining.,
+fluconazole,atorvastatin,moderate,Fluconazole can raise the statin level and the risk of muscle damage.,Report any muscle pain or dark urine.,liver
+fluconazole,simvastatin,moderate,Fluconazole can raise the statin level and the risk of muscle damage.,Report any muscle pain or dark urine.,liver
+fluconazole,glimepiride,moderate,Fluconazole can raise glimepiride levels and cause low blood sugar.,Check blood sugar more often.,
+fluconazole,gliclazide,moderate,Fluconazole can raise gliclazide levels and cause low blood sugar.,Check blood sugar more often.,
+amlodipine,simvastatin,moderate,Amlodipine raises the simvastatin level.,Keep simvastatin at 20 mg or lower.,
+digoxin,furosemide,moderate,Low potassium caused by furosemide can make digoxin toxic.,Ask the doctor to check potassium and digoxin levels.,kidney
+digoxin,spironolactone,moderate,Spironolactone can change digoxin levels.,Ask the doctor to check digoxin levels.,kidney
+allopurinol,amoxicillin,minor,Taking these together raises the chance of a skin rash.,Stop and call the doctor if a rash appears.,
+allopurinol,amoxicillin_clavulanate,minor,Taking these together raises the chance of a skin rash.,Stop and call the doctor if a rash appears.,
+carbamazepine,valproate,moderate,Each can change the level of the other.,Ask the doctor to check blood levels.,liver
+carbamazepine,tramadol,moderate,Carbamazepine can make tramadol weaker and raise the seizure risk.,Ask the doctor before combining.,
+valproate,aspirin,moderate,Aspirin can raise the active level of valproate.,Ask the doctor before using aspirin.,liver
+tramadol,ondansetron,moderate,Ondansetron may make tramadol less effective and both can raise serotonin.,Ask the doctor or pharmacist.,
+metoclopramide,sertraline,moderate,Together they can cause restlessness and raise serotonin.,Ask the doctor before combining.,
+metoclopramide,escitalopram,moderate,Together they can cause restlessness and raise serotonin.,Ask the doctor before combining.,
+metoclopramide,fluoxetine,moderate,Together they can cause restlessness and raise serotonin.,Ask the doctor before combining.,
+omeprazole,diazepam,minor,Omeprazole can slightly raise diazepam levels.,Watch for extra sleepiness.,
+metformin,furosemide,minor,Furosemide can slightly raise metformin levels.,Keep kidney tests up to date.,kidney
+domperidone,metoclopramide,moderate,These two are the same kind of medicine and together raise side effects.,Use only one.,
+tizanidine,ciprofloxacin,major,"Ciprofloxacin makes tizanidine much stronger, causing very low blood pressure and heavy sleepiness.",Do not use this pair.,heart
+amiodarone,warfarin,major,Amiodarone strongly raises warfarin levels and the risk of bleeding.,The doctor must adjust the warfarin dose and check INR often.,
+amiodarone,digoxin,major,Amiodarone raises digoxin levels and can cause toxicity.,The doctor must reduce the digoxin dose and monitor.,heart
+amiodarone,simvastatin,moderate,Amiodarone raises simvastatin levels and the risk of muscle damage.,Ask the doctor about a lower statin dose or another statin.,liver
+co_trimoxazole,warfarin,major,Co-trimoxazole raises warfarin levels and the risk of serious bleeding.,Avoid this pair or have INR checked within a few days.,
+co_trimoxazole,spironolactone,major,Both raise potassium. The level can become dangerous.,Avoid this pair or have potassium checked.,kidney
+erythromycin,simvastatin,major,Erythromycin raises simvastatin levels and the risk of muscle damage.,Pause the statin during the course. Ask the doctor.,liver
+erythromycin,atorvastatin,moderate,Erythromycin raises atorvastatin levels and the risk of muscle pain.,Report muscle pain. Ask the doctor about pausing the statin.,
+erythromycin,carbamazepine,major,Erythromycin raises carbamazepine levels and can cause dizziness and confusion.,Avoid this pair or monitor the level.,
+erythromycin,warfarin,moderate,Erythromycin can raise warfarin levels and the risk of bleeding.,Have INR checked during the course.,
+erythromycin,sildenafil,moderate,"Erythromycin raises sildenafil levels, so low blood pressure is more likely.",Use the lowest strength and stand up slowly.,
+phenytoin,warfarin,moderate,Phenytoin can change warfarin effect in both directions.,Have INR checked more often.,
+phenytoin,fluconazole,major,Fluconazole raises phenytoin levels and can cause toxicity.,Avoid this pair or monitor the phenytoin level.,
+phenytoin,valproate,moderate,These two change each other's blood levels.,The doctor should monitor levels.,
+phenytoin,omeprazole,moderate,Omeprazole can raise phenytoin levels.,Report dizziness or unsteady walking.,
+methyldopa,ferrous_sulfate,moderate,Iron reduces how much methyldopa the body absorbs.,Keep them at least two hours apart.,
+metronidazole,tinidazole,moderate,These are the same kind of antibiotic. Taking both doubles the side effects.,Use only one.,
+hydroxychloroquine,azithromycin,moderate,Both can affect the heart rhythm.,Ask the doctor. An ECG may be needed.,heart
+glibenclamide,fluconazole,major,Fluconazole raises glibenclamide levels and can cause dangerously low sugar.,Avoid this pair or check sugar often.,pancreas
+tamsulosin,sildenafil,moderate,Both lower blood pressure. Dizziness or fainting is possible.,Start with the lowest strength and stand up slowly.,
+pseudoephedrine,bisoprolol,moderate,The decongestant can raise blood pressure and work against the heart medicine.,Choose a cold medicine without a decongestant.,
+pseudoephedrine,amlodipine,moderate,The decongestant can raise blood pressure and work against the blood pressure medicine.,Choose a cold medicine without a decongestant.,
+pseudoephedrine,enalapril,moderate,The decongestant can raise blood pressure and work against the blood pressure medicine.,Choose a cold medicine without a decongestant.,
+pseudoephedrine,losartan,moderate,The decongestant can raise blood pressure and work against the blood pressure medicine.,Choose a cold medicine without a decongestant.,
+prednisolone,aspirin,moderate,Together they raise the risk of stomach ulcers and bleeding.,Take with food and ask about stomach protection.,stomach
+ketorolac,clopidogrel,major,Ketorolac with a blood thinner raises the risk of serious bleeding.,Avoid this pair.,stomach
+loperamide,clarithromycin,moderate,"Clarithromycin raises loperamide levels, which can affect the heart.",Do not exceed the label amount.,
+calcium_carbonate,levothyroxine,moderate,Calcium reduces the absorption of levothyroxine.,Take levothyroxine on an empty stomach and keep calcium four hours away.,thyroid
+folic_acid,phenytoin,moderate,Folic acid can lower phenytoin levels.,Tell the doctor you take both.,
+vitamin_d3,hydrochlorothiazide,moderate,Together they can raise blood calcium.,The doctor may check calcium if you take both for long.,

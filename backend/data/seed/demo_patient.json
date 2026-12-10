@@ -1,0 +1,104 @@
+{
+  "name": "Demo Patient",
+  "age": 62,
+  "sex": "Male",
+  "conditions": [
+    "High blood pressure",
+    "Type 2 diabetes",
+    "Mild kidney disease"
+  ],
+  "allergies": [
+    "Penicillin"
+  ],
+  "medicines": [
+    {
+      "brand": "Voltaren",
+      "dose": "50 mg",
+      "frequency": "Twice daily after meals",
+      "times": [
+        "08:00",
+        "20:00"
+      ]
+    },
+    {
+      "brand": "Coumadin",
+      "dose": "5 mg",
+      "frequency": "Once daily",
+      "times": [
+        "18:00"
+      ]
+    },
+    {
+      "brand": "Zestril",
+      "dose": "10 mg",
+      "frequency": "Once daily",
+      "times": [
+        "08:00"
+      ]
+    },
+    {
+      "brand": "Norvasc",
+      "dose": "5 mg",
+      "frequency": "Once daily",
+      "times": [
+        "08:00"
+      ]
+    },
+    {
+      "brand": "Glucophage",
+      "dose": "500 mg",
+      "frequency": "Twice daily with meals",
+      "times": [
+        "08:00",
+        "20:00"
+      ]
+    }
+  ],
+  "labs_taken_on": "2026-11-20",
+  "labs": [
+    {
+      "test": "creatinine",
+      "value": 1.6
+    },
+    {
+      "test": "egfr",
+      "value": 52
+    },
+    {
+      "test": "urea",
+      "value": 58
+    },
+    {
+      "test": "potassium",
+      "value": 4.6
+    },
+    {
+      "test": "alt",
+      "value": 62
+    },
+    {
+      "test": "ast",
+      "value": 38
+    },
+    {
+      "test": "hba1c",
+      "value": 8.1
+    },
+    {
+      "test": "glucose_fasting",
+      "value": 152
+    },
+    {
+      "test": "hemoglobin",
+      "value": 12.4
+    },
+    {
+      "test": "inr",
+      "value": 2.6
+    },
+    {
+      "test": "cholesterol",
+      "value": 214
+    }
+  ]
+}

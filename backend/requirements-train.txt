@@ -1,0 +1,6 @@
+torch>=2.3
+torchvision>=0.18
+onnx>=1.16
+onnxscript>=0.1
+pillow>=10.1
+numpy>=1.26

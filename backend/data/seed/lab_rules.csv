@@ -1,0 +1,38 @@
+test,direction,target_kind,target,severity,effect,advice,organs,confidence
+creatinine,high,group,nsaid,major,The kidneys are already under strain. NSAID painkillers reduce blood flow to the kidneys and can make this worse.,Avoid. Ask the doctor for a kidney safe pain medicine such as paracetamol.,kidney,High
+egfr,low,group,nsaid,major,The kidneys are already under strain. NSAID painkillers reduce blood flow to the kidneys and can make this worse.,Avoid. Ask the doctor for a kidney safe pain medicine such as paracetamol.,kidney,High
+creatinine,high,salt,metformin,moderate,With weak kidney function metformin can build up in the body.,Ask the doctor to check the dose. It may need to be lowered or stopped.,kidney,High
+egfr,low,salt,metformin,moderate,With weak kidney function metformin can build up in the body.,Ask the doctor to check the dose. It may need to be lowered or stopped.,kidney,High
+creatinine,high,group,ace_inhibitor|arb,moderate,Kidney function is reduced. These medicines can change kidney function and raise potassium.,Do not stop on your own. Ask the doctor about repeat kidney and potassium tests.,kidney,Medium
+egfr,low,group,ace_inhibitor|arb,moderate,Kidney function is reduced. These medicines can change kidney function and raise potassium.,Do not stop on your own. Ask the doctor about repeat kidney and potassium tests.,kidney,Medium
+creatinine,high,group,potassium_sparing,major,Kidney function is reduced. This water tablet can raise potassium to a dangerous level.,Ask the doctor before taking more. Potassium needs a repeat test.,kidney,High
+egfr,low,group,gabapentinoid,moderate,This medicine leaves the body through the kidneys. With weak kidneys the usual dose can be too high.,Ask the doctor to adjust the dose.,kidney,High
+egfr,low,group,cardiac_glycoside,moderate,Digoxin leaves the body through the kidneys and can build up when they are weak.,Ask the doctor to check the digoxin level and dose.,kidney,High
+potassium,high,group,ace_inhibitor|arb|potassium_sparing,major,Potassium is already high. This medicine can raise it further and affect the heart rhythm.,Contact the doctor today. Do not take more until potassium is checked again.,kidney,High
+potassium,low,group,cardiac_glycoside,major,Low potassium makes digoxin more likely to cause heart rhythm problems.,Contact the doctor today. Potassium needs correcting.,,High
+potassium,low,group,loop_diuretic,moderate,This water tablet can lower potassium even more.,Ask the doctor about a potassium check and supplement.,kidney,High
+sodium,low,group,ssri,moderate,Sodium is already low. This antidepressant can lower it further. This happens mostly in older people.,Ask the doctor about repeat tests.,,Medium
+alt,high,group,statin,moderate,Liver enzymes are high. Cholesterol tablets can add to the strain on the liver.,Ask the doctor about repeat liver tests before continuing.,liver,Medium
+ast,high,group,statin,moderate,Liver enzymes are high. Cholesterol tablets can add to the strain on the liver.,Ask the doctor about repeat liver tests before continuing.,liver,Medium
+alt,high,salt,paracetamol,moderate,Liver enzymes are high. Paracetamol is processed by the liver.,Keep to the lowest dose and ask the doctor.,liver,High
+bilirubin,high,salt,paracetamol,moderate,Bilirubin is high and this can mean the liver is not working well. Paracetamol is processed by the liver.,Keep to the lowest dose and ask the doctor.,liver,High
+alt,high,salt,valproate|carbamazepine,moderate,Liver enzymes are high. This seizure medicine is processed by the liver.,Ask the doctor about liver tests and the dose.,liver,Medium
+wbc,low,salt,carbamazepine,moderate,White cell count is low. This medicine can lower it further.,Ask the doctor about repeat blood tests.,,Medium
+platelets,low,group,nsaid|salicylate|antiplatelet|anticoagulant,major,Platelets are low so bleeding is more likely. This medicine raises the bleeding risk even more.,Avoid until the doctor has reviewed it.,stomach,High
+hemoglobin,low,group,nsaid,moderate,Hemoglobin is low. NSAID painkillers can cause hidden stomach bleeding and this makes anaemia worse.,Ask the doctor about a safer pain medicine.,stomach,Medium
+hemoglobin,low,group,anticoagulant|antiplatelet,moderate,Hemoglobin is low. Blood thinners can cause hidden bleeding.,Ask the doctor to check for bleeding.,,Medium
+inr,high,group,nsaid|salicylate,major,INR is high so the blood is already very thin. This medicine adds to the bleeding risk.,Contact the doctor today.,stomach,High
+inr,high,group,anticoagulant,major,INR is above the target range. The dose of this blood thinner may need to be lowered.,Contact the doctor today. Do not change the dose on your own.,,High
+inr,low,group,anticoagulant,moderate,INR is below the target range. The blood may clot more easily than intended.,Ask the doctor about the dose.,,High
+glucose_fasting,high,group,corticosteroid,moderate,Blood sugar is already high. Steroids raise it further.,Check blood sugar more often and tell the doctor.,,High
+hba1c,high,group,corticosteroid,moderate,Blood sugar control is already poor. Steroids raise sugar further.,Check blood sugar more often and tell the doctor.,,High
+glucose_fasting,low,group,sulfonylurea,major,Blood sugar is low. This medicine lowers sugar further and can cause fainting.,Contact the doctor today before the next dose.,,High
+uric_acid,high,group,loop_diuretic,moderate,Uric acid is high. This water tablet can raise it further and trigger gout.,Ask the doctor about alternatives.,kidney,Medium
+potassium,high,salt,co_trimoxazole,major,"Co-trimoxazole can raise potassium further, and the level is already high.",Ask the doctor before using it.,kidney,Medium
+egfr,low,salt,co_trimoxazole,moderate,"With weak kidneys, co-trimoxazole can build up and raise potassium.",The dose may need to be lower. Ask the doctor.,kidney,Medium
+egfr,low,salt,ketorolac,major,Ketorolac can harm kidneys that already work poorly.,Avoid it. Ask the doctor for a safer pain medicine.,kidney,High
+platelets,low,salt,ketorolac|piroxicam,major,Platelets are low and this painkiller raises the risk of bleeding.,Avoid it. Use paracetamol unless the doctor says otherwise.,stomach,High
+hba1c,high,salt,prednisolone,moderate,"Prednisolone raises blood sugar, and your sugar control is already weak.",Ask the doctor and check sugar more often.,pancreas,Medium
+alt,high,salt,pioglitazone|amiodarone|phenytoin,moderate,Your liver enzymes are high and this medicine can affect the liver.,Ask the doctor to review it.,liver,Medium
+potassium,low,group,thiazide,moderate,"This water tablet can lower potassium further, and the level is already low.",Ask the doctor to review it.,heart,Medium
+sodium,low,group,thiazide,major,"This water tablet can lower sodium further, and the level is already low.",Ask the doctor to review it soon.,brain,High

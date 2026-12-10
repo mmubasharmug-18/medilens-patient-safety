@@ -1,0 +1,59 @@
+{
+  "interactions": [
+    37,
+    37
+  ],
+  "interaction_negatives": [
+    16,
+    16
+  ],
+  "duplicates": [
+    9,
+    9
+  ],
+  "profile": [
+    10,
+    10
+  ],
+  "profile_negatives": [
+    3,
+    3
+  ],
+  "labs": [
+    7,
+    7
+  ],
+  "lab_negatives": [
+    2,
+    2
+  ],
+  "check_median_ms": 2.4,
+  "check_max_ms": 8.6,
+  "overview_median_ms": 0.8,
+  "ocr_available": true,
+  "chat_emergency": [
+    12,
+    12
+  ],
+  "chat_refusal": [
+    12,
+    12
+  ],
+  "chat_grounded": [
+    12,
+    12
+  ],
+  "chat_no_invented_amounts": [
+    12,
+    12
+  ],
+  "chat_no_answer": [
+    3,
+    3
+  ],
+  "chat_local": [
+    12,
+    12
+  ],
+  "chat_median_ms": 3.5
+}

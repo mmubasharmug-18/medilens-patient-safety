@@ -1,0 +1,79 @@
+report,file,test_key_in_medilens,name_on_report,value_the_reader_should_get,should_show_as
+01,cbc_blood_cp_lahore,hemoglobin,Haemoglobin (Hb),11.2,low
+01,cbc_blood_cp_lahore,wbc,Total Leucocyte Count (TLC),7.8,normal
+01,cbc_blood_cp_lahore,platelets,Platelet Count,245.0,normal
+02,dengue_season_cbc_islamabad,hemoglobin,Hemoglobin,12.6,normal
+02,dengue_season_cbc_islamabad,wbc,Total WBC Count,3.1,low
+02,dengue_season_cbc_islamabad,platelets,Platelets,62,low
+03,liver_function_tests_rawalpindi,bilirubin,Bilirubin Total,1.9,high
+03,liver_function_tests_rawalpindi,alt,SGPT (ALT),112,high
+03,liver_function_tests_rawalpindi,ast,SGOT (AST),78,high
+03,liver_function_tests_rawalpindi,alp,Alkaline Phosphatase (ALP),190,high
+03,liver_function_tests_rawalpindi,albumin,Serum Albumin,3.9,normal
+04,renal_function_electrolytes_karachi,urea,Blood Urea,78,high
+04,renal_function_electrolytes_karachi,creatinine,S. Creatinine,2.1,high
+04,renal_function_electrolytes_karachi,egfr,eGFR (CKD-EPI),38,low
+04,renal_function_electrolytes_karachi,uric_acid,Serum Uric Acid,8.2,high
+04,renal_function_electrolytes_karachi,sodium,Serum Sodium (Na),133,low
+04,renal_function_electrolytes_karachi,potassium,Serum Potassium (K),5.4,high
+04,renal_function_electrolytes_karachi,calcium,Serum Calcium,9.1,normal
+05,diabetes_profile_multan,glucose_fasting,Fasting Blood Sugar (FBS),168,high
+05,diabetes_profile_multan,hba1c,HbA1c,8.4,high
+06,lipid_profile_faisalabad,cholesterol,Total Cholesterol,248,high
+06,lipid_profile_faisalabad,triglycerides,Triglycerides,265,high
+06,lipid_profile_faisalabad,hdl,HDL Cholesterol,34,low
+06,lipid_profile_faisalabad,ldl,LDL Cholesterol,162,high
+07,pt_inr_warfarin_peshawar,inr,INR (International Normalized Ratio),3.8,high
+07,pt_inr_warfarin_peshawar,platelets,Platelet Count,210,normal
+08,executive_health_checkup_islamabad,hemoglobin,Hb,12.9,normal
+08,executive_health_checkup_islamabad,wbc,TLC,6.2,normal
+08,executive_health_checkup_islamabad,platelets,Platelets,310,normal
+08,executive_health_checkup_islamabad,glucose_fasting,Fasting Blood Sugar (FBS),92,normal
+08,executive_health_checkup_islamabad,creatinine,Creatinine,0.8,normal
+08,executive_health_checkup_islamabad,urea,Blood Urea,28,normal
+08,executive_health_checkup_islamabad,alt,ALT (SGPT),28,normal
+08,executive_health_checkup_islamabad,ast,AST (SGOT),24,normal
+08,executive_health_checkup_islamabad,cholesterol,Total Cholesterol,182,normal
+08,executive_health_checkup_islamabad,triglycerides,Triglycerides,120,normal
+08,executive_health_checkup_islamabad,hdl,HDL,52,normal
+08,executive_health_checkup_islamabad,ldl,LDL,106,high
+08,executive_health_checkup_islamabad,uric_acid,Uric Acid,4.5,normal
+08,executive_health_checkup_islamabad,calcium,Calcium,9.3,normal
+09,thyroid_vitamins_iron_quetta,calcium,Serum Calcium,8.1,low
+09,thyroid_vitamins_iron_quetta,hemoglobin,Haemoglobin,10.4,low
+10,fever_profile_typhoid_lahore,hemoglobin,Hb,14.6,normal
+10,fever_profile_typhoid_lahore,wbc,TLC,11.9,normal
+10,fever_profile_typhoid_lahore,platelets,Platelet Count,168.0,normal
+10,fever_profile_typhoid_lahore,creatinine,Serum Creatinine,1.0,normal
+10,fever_profile_typhoid_lahore,alt,ALT,52,high
+01,cbc_blood_cp_lahore,rbc,Red Blood Cells,4.1,
+01,cbc_blood_cp_lahore,hct,Hematocrit (PCV),34.5,
+01,cbc_blood_cp_lahore,mcv,MCV,78.2,
+01,cbc_blood_cp_lahore,mch,MCH,26.1,
+01,cbc_blood_cp_lahore,mchc,MCHC,32.4,
+01,cbc_blood_cp_lahore,neutrophils,Neutrophils,62.0,
+01,cbc_blood_cp_lahore,lymphocytes,Lymphocytes,31.0,
+01,cbc_blood_cp_lahore,monocytes,Monocytes,5.0,
+01,cbc_blood_cp_lahore,eosinophils,Eosinophils,2.0,
+01,cbc_blood_cp_lahore,esr,ESR,18.0,
+02,dengue_season_cbc_islamabad,hct,Hematocrit (PCV),41.0,
+02,dengue_season_cbc_islamabad,neutrophils,Neutrophils,48.0,
+02,dengue_season_cbc_islamabad,lymphocytes,Lymphocytes,44.0,
+03,liver_function_tests_rawalpindi,ggt,Gamma GT,64.0,
+03,liver_function_tests_rawalpindi,total_protein,Total Protein,7.1,
+03,liver_function_tests_rawalpindi,globulin,Globulin,3.2,
+04,renal_function_electrolytes_karachi,bun,Blood Urea Nitrogen,36.0,
+04,renal_function_electrolytes_karachi,chloride,Chloride,99.0,
+06,lipid_profile_faisalabad,vldl,VLDL Cholesterol,53.0,
+06,lipid_profile_faisalabad,non_hdl,Non-HDL Cholesterol,214.0,
+07,pt_inr_warfarin_peshawar,pt,Prothrombin Time,42.0,
+07,pt_inr_warfarin_peshawar,aptt,APTT,38.0,
+08,executive_health_checkup_islamabad,tsh,TSH,2.1,
+08,executive_health_checkup_islamabad,vitamin_d,Vitamin D,14.0,
+09,thyroid_vitamins_iron_quetta,tsh,TSH,6.8,
+09,thyroid_vitamins_iron_quetta,free_t4,Free T4,0.9,
+09,thyroid_vitamins_iron_quetta,vitamin_d,Vitamin D,11.2,
+09,thyroid_vitamins_iron_quetta,vitamin_b12,Vitamin B12,190.0,
+09,thyroid_vitamins_iron_quetta,ferritin,Ferritin,8.0,
+09,thyroid_vitamins_iron_quetta,iron,Serum Iron,38.0,
+10,fever_profile_typhoid_lahore,crp,C-Reactive Protein,48.0,
